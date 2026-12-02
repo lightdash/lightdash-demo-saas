@@ -203,13 +203,7 @@ tiles:
       content: >
         # Win Rate Basic
 
-        <a href="https://imgbox.com/VZqwfCjh" target="_blank"><img
-        src="https://thumbs2.imgbox.com/a5/52/VZqwfCjh_t.png" alt="image host"
-        /></a> <a href="https://imgbox.com/VZqwfCjh" target="_blank"><img
-        src="https://thumbs2.imgbox.com/a5/52/VZqwfCjh_t.png" alt="image host"
-        /></a> <a href="https://imgbox.com/VZqwfCjh" target="_blank"><img
-        src="https://thumbs2.imgbox.com/a5/52/VZqwfCjh_t.png" alt="image host"
-        /></a>
+        <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-yellow.png" alt="Plumly" style="width:100%;max-width:64px" /> <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-yellow.png" alt="Plumly" style="width:100%;max-width:64px" /> <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-yellow.png" alt="Plumly" style="width:100%;max-width:64px" />
       hideFrame: false
       title: ""
     tabUuid: 93da8604-f5f2-4fcc-82d1-e85752710a4e
@@ -232,9 +226,7 @@ tiles:
   - h: 6
     properties:
       content: >-
-        <a href="https://imgbox.com/iLTkKtIg" target="_blank"><img
-        src="https://thumbs2.imgbox.com/bc/8c/iLTkKtIg_t.png" alt="image host"
-        width="180" /></a>
+        <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-logo-horizontal.png" alt="Plumly" style="width:100%;max-width:180px" />
 
         <br />
 
@@ -260,9 +252,7 @@ tiles:
   - h: 6
     properties:
       content: >-
-        <a href="https://imgbox.com/iLTkKtIg" target="_blank"><img
-        src="https://thumbs2.imgbox.com/bc/8c/iLTkKtIg_t.png" alt="image host"
-        width="180" /></a>
+        <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-logo-horizontal.png" alt="Plumly" style="width:100%;max-width:180px" />
 
         <br />
 
@@ -298,14 +288,7 @@ tiles:
       content: >-
         # Win Rate Professional
 
-        <a href="https://imgbox.com/Z7wVqPJa" target="_blank"><img
-        src="https://thumbs2.imgbox.com/65/b5/Z7wVqPJa_t.png" alt="image host"
-        /></a> <a href="https://imgbox.com/Z7wVqPJa" target="_blank"><img
-        src="https://thumbs2.imgbox.com/65/b5/Z7wVqPJa_t.png" alt="image host"
-        /></a>                   <a href="https://imgbox.com/Z7wVqPJa"
-        target="_blank"><img
-        src="https://thumbs2.imgbox.com/65/b5/Z7wVqPJa_t.png" alt="image host"
-        /></a>
+        <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-purple.png" alt="Plumly" style="width:100%;max-width:64px" /> <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-purple.png" alt="Plumly" style="width:100%;max-width:64px" />                   <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-purple.png" alt="Plumly" style="width:100%;max-width:64px" />
       hideFrame: false
       title: ""
     tabUuid: 93da8604-f5f2-4fcc-82d1-e85752710a4e
@@ -366,13 +349,7 @@ tiles:
       content: >
         # Win Rate Enterprise
 
-        <a href="https://imgbox.com/VZqwfCjh" target="_blank"><img
-        src="https://thumbs2.imgbox.com/a5/52/VZqwfCjh_t.png" alt="image host"
-        /></a> <a href="https://imgbox.com/VZqwfCjh" target="_blank"><img
-        src="https://thumbs2.imgbox.com/a5/52/VZqwfCjh_t.png" alt="image host"
-        /></a> <a href="https://imgbox.com/VZqwfCjh" target="_blank"><img
-        src="https://thumbs2.imgbox.com/a5/52/VZqwfCjh_t.png" alt="image host"
-        /></a>
+        <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-yellow.png" alt="Plumly" style="width:100%;max-width:64px" /> <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-yellow.png" alt="Plumly" style="width:100%;max-width:64px" /> <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-yellow.png" alt="Plumly" style="width:100%;max-width:64px" />
       hideFrame: false
       title: ""
     tabUuid: 93da8604-f5f2-4fcc-82d1-e85752710a4e
@@ -522,9 +499,7 @@ tiles:
   - h: 4
     properties:
       content: >-
-        <a href="https://imgbox.com/iLTkKtIg" target="_blank"><img
-        src="https://thumbs2.imgbox.com/bc/8c/iLTkKtIg_t.png" alt="image host"
-        width="250" /></a>
+        <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-logo-horizontal.png" alt="Plumly" style="width:100%;max-width:250px" />
       hideFrame: false
       title: ""
     tabUuid: 27d2573e-5c2f-4551-b86e-45d70c13ac5c
@@ -565,9 +540,7 @@ tiles:
   - h: 4
     properties:
       content: >-
-        <a href="https://imgbox.com/Z7wVqPJa" target="_blank"><img
-        src="https://thumbs2.imgbox.com/65/b5/Z7wVqPJa_t.png" alt="image host"
-        width="220" /></a> 
+        <img src="https://raw.githubusercontent.com/lightdash/lightdash-demo-saas/cd6440498b5fb0e8db1742ea867edabacfb8b792/assets/plumly/plumly-badge-purple.png" alt="Plumly" style="width:100%;max-width:220px" /> 
       hideFrame: false
       title: ""
     tabUuid: 93da8604-f5f2-4fcc-82d1-e85752710a4e
