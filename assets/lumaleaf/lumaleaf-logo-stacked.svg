@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="700" viewBox="0 0 800 700">
+  <circle cx="292" cy="168" r="74" fill="#F6A600"/>
+  <circle cx="292" cy="168" r="100" fill="none" stroke="#FFC54D" stroke-width="10" stroke-dasharray="4 30" stroke-linecap="round"/>
+  <line x1="262" y1="427" x2="212" y2="482" stroke="#0C4B33" stroke-width="16" stroke-linecap="round"/>
+  <path d="M250 440C250 250 380 110 560 100L250 440Z" fill="#1E8E5B"/>
+  <path d="M560 100C570 290 440 440 250 440L560 100Z" fill="#A7E7C1"/>
+  <path d="M250 440C250 250 380 110 560 100C570 290 440 440 250 440Z" fill="none" stroke="#1E8E5B" stroke-width="10" stroke-linejoin="round"/>
+  <line x1="262" y1="427" x2="520" y2="144" stroke="#0C4B33" stroke-width="9" stroke-linecap="round"/>
+  <path d="M340 341L340 262M410 265L410 196M368 311L452 311M436 236L512 236" fill="none" stroke="#0C4B33" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <path d="M556 318C592 364 606 390 606 416A50 50 0 1 1 506 416C506 390 520 364 556 318Z" fill="#16697A"/>
+  <path d="M532 420A26 26 0 0 0 552 444" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+  <text x="400" y="596" text-anchor="middle" font-family="'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="116" font-weight="700" letter-spacing="-2"><tspan fill="#0C4B33">Luma</tspan><tspan fill="#1E8E5B">Leaf</tspan></text>
+  <text x="406" y="660" text-anchor="middle" font-family="'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="12" fill="#16697A">SMART PLANT CARE</text>
+</svg>
